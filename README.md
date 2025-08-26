@@ -18,7 +18,19 @@ It is useful when dealing with large Excel files that need to be split into smal
 
 You can use this tool in **two ways**:  
 
-### 🔹 1. Run with Python (Source Code)  
+### 🔹 1. Use the Windows `.exe` (No Python Needed)  
+If you don’t want to install Python:  
+
+1. Download **ExcelToJsonConverter.exe**.  
+2. Run it by double-clicking or from terminal:  
+   ```bash
+   ExcelToJsonConverter.exe
+   ```
+4. Follow the prompts for file path and chunk size.  
+
+✅ Works on Windows without Python installed.  
+
+### 🔹 2. Run with Python (Source Code)  
 Clone this repo and run the script:  
 
 ```bash
@@ -27,21 +39,6 @@ cd excel-to-json-converter
 pip install -r requirements.txt
 python ExcelToJsonConverter.py
 ```
-
-### 🔹 2. Use the Windows `.exe` (No Python Needed)  
-If you don’t want to install Python:  
-
-1. Go to the [Releases page](https://github.com/isuruekb/excel-to-json-converter/releases).  
-2. Download **ExcelToJsonConverter.exe**.  
-3. Run it by double-clicking or from terminal:  
-   ```bash
-   ExcelToJsonConverter.exe
-   ```
-4. Follow the prompts for file path and chunk size.  
-
-✅ Works on Windows without Python installed.  
-
----
 
 ## 📌 Example Output  
 
